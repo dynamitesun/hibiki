@@ -1,6 +1,6 @@
 niconico #料理 short: 56
 niconico #料理 long: 15
-niconico #簡単レシピ short: 66
+niconico #簡単レシピ short: 65
 niconico #簡単レシピ long: 42
 niconico #あるある short: 21
 niconico #あるある long: 32
@@ -12,14 +12,14 @@ niconico #ゲーム実況 short: 65
 niconico #ゲーム実況 long: 2
 niconico #切り抜き short: 72
 niconico #切り抜き long: 72
-niconico total: 516
-LmRbx_SDDFA [default] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-LmRbx_SDDFA [tv] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-LmRbx_SDDFA [web_embedded] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-LmRbx_SDDFA [mweb] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-LmRbx_SDDFA [android_vr] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-LmRbx_SDDFA [transcript_api] RequestBlocked: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=LmRbx_SDDFA! This is most likely caused by:
+niconico total: 515
+ApEO9sGqbuQ [default] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ApEO9sGqbuQ [tv] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ApEO9sGqbuQ [web_embedded] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ApEO9sGqbuQ [mweb] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ApEO9sGqbuQ [android_vr] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ApEO9sGqbuQ [transcript_api] RequestBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ApEO9sGqbuQ! This is most likely caused by:
 
 YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
 - You have done too many reque
@@ -33,17 +33,28 @@ Could not retrieve a transcript for the video https://www.youtube.com/watch?v=BD
 
 YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
 - You have done too many reque
-Ztlu3lz0s78 [default] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Ztlu3lz0s78 [tv] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Ztlu3lz0s78 [web_embedded] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Ztlu3lz0s78 [mweb] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Ztlu3lz0s78 [android_vr] from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-Ztlu3lz0s78 [transcript_api] RequestBlocked: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=Ztlu3lz0s78! This is most likely caused by:
+iAnIsYKXCZU [default] ERROR: [youtube] iAnIsYKXCZU: The uploader has not made this video available in your country
+This video is available in Japan.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+iAnIsYKXCZU [tv] ERROR: [youtube] iAnIsYKXCZU: The uploader has not made this video available in your country
+This video is available in Japan.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+iAnIsYKXCZU [web_embedded] ERROR: [youtube] iAnIsYKXCZU: The uploader has not made this video available in your country
+This video is available in Japan.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+iAnIsYKXCZU [mweb] ERROR: [youtube] iAnIsYKXCZU: The uploader has not made this video available in your country
+This video is available in Japan.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+iAnIsYKXCZU [android_vr] ERROR: [youtube] iAnIsYKXCZU: The uploader has not made this video available in your country
+This video is available in Japan.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+iAnIsYKXCZU [transcript_api] VideoUnplayable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=iAnIsYKXCZU! This is most likely caused by:
 
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many reque
+The video is unplayable for the following reason: The uploader has not made this video available in your country
+
+If you are s
 YouTube is blocking subtitle downloads from this machine; skipping subtitles this run. Add a YT_COOKIES secret to fix.
 working method: []
-whisper: 3 videos waiting
-whisper: 1 videos got subtitles in 60s
+whisper: 2 videos waiting
+whisper: 0 videos got subtitles in 43s
