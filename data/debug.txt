@@ -46,4 +46,4 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 YouTube is blocking subtitle downloads from this machine; skipping subtitles this run. Add a YT_COOKIES secret to fix.
 working method: []
 whisper: 2 videos waiting
-whisper: 0 videos got subtitles in 65s
+whisper: 0 videos got subtitles in 35s
